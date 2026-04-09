@@ -78,7 +78,7 @@ HEADERS = ["Company", "Position", "Location", "Date Applied", "Status", "Pay", "
 
 
 def parse_field(raw: str) -> str:
-    """Replace pipes with spaces so 'Software|Engineer' → 'Software Engineer'."""
+    """Replace hyphens with spaces so 'Software-Engineer' → 'Software Engineer'."""
     return raw.replace("-", " ")
 
 
